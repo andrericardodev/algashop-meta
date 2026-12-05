@@ -1,6 +1,6 @@
 [submodule "microservices/ordering"]
 	path = microservices/ordering
 	url = git@github.com:andrericardodev/algashop-ordering.git
-[submodule "microservices/docs"]
-	path = microservices/docs
+[submodule "docs"]
+	path = docs
 	url = git@github.com:andrericardodev/algashop-docs.git
