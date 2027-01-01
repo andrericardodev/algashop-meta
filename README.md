@@ -35,6 +35,7 @@ git submodule update --init --recursive
 
 ```bash
 cd microservices/ordering
-./gradlew test       # testes + relatório de cobertura (build/reports/jacoco)
+./gradlew check      # todos os testes (unitários e de integração)
+./gradlew test       # só testes unitários + relatório de cobertura (build/reports/jacoco)
 ./gradlew bootRun    # sobe a aplicação
 ```
